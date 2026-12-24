@@ -4,9 +4,9 @@
 
 The Swing components (`panelDashboard`, buttons, combo boxes) are laid out in IntelliJ GUI Designer `.form` files. The Java sources contain no generated `$$$setupUI$$$` code, so only IntelliJ's form compiler creates those components. Build and run from IntelliJ IDEA, or switch the GUI Designer setting to generate the layout into Java source.
 
-### The README says Paycheck is the deposit window. Which is which?
+### Which window is for deposits, Paycheck or Payment?
 
-The code is the reverse: `PaycheckWindow` withdraws (records `WITHDRAW`) and `PaymentWindows` deposits (records `DEPOSIT`). There is no separate bill payment operation in the code.
+`PaycheckWindow` withdraws (records `WITHDRAW`) and `PaymentWindows` deposits (records `DEPOSIT`). There is no separate bill payment operation in the code.
 
 ### History inserts fail on Linux. Why?
 
