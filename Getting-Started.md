@@ -24,6 +24,8 @@ mysql -u root -p atm < database/tablehistory.sql
 
 The dumps create and fill the `karty` (cards and PINs), `stan_konta` (balances) and `tablehistory` (operations) tables. The same data is in CSV files next to them. [`database/README.md`](https://github.com/dawidolko/ATM-System-Java-Swing/blob/main/database/README.md) describes the phpMyAdmin route (XAMPP or WAMP).
 
+![SQL code creating the stan_konta, karty and tablehistory tables and filling them with values](https://raw.githubusercontent.com/dawidolko/ATM-System-Java-Swing/main/img/photo11.png)
+
 ## Connection settings
 
 [`public/src/DatabaseConnector.java`](https://github.com/dawidolko/ATM-System-Java-Swing/blob/main/public/src/DatabaseConnector.java):
@@ -34,6 +36,8 @@ private static final String DATABASE_USER = "root";
 ```
 
 The password constant is empty. Edit the file if your server differs.
+
+![Project Structure window: Modules, Dependencies, plus button, JARs or Directories](https://raw.githubusercontent.com/dawidolko/ATM-System-Java-Swing/main/img/photo8.png)
 
 ## Run in IntelliJ IDEA
 

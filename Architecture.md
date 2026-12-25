@@ -33,6 +33,8 @@ The `public/production/` and `out/` folders hold compiled IntelliJ output, not s
 
 Every window opens its own JDBC connection through `DatabaseConnector.connect()` and runs SQL directly; there is no DAO layer.
 
+![UML class diagram with the fields and methods of every class](https://raw.githubusercontent.com/dawidolko/ATM-System-Java-Swing/main/img/photo3.png)
+
 ## Window flow
 
 ```mermaid
@@ -48,6 +50,10 @@ flowchart LR
     B & W & Dep & H -->|return| MW
     D & B & W & Dep & H & MW -.-> DB[(MySQL atm)]
 ```
+
+![PIN window with four hidden digits typed in and the ENTER button](https://raw.githubusercontent.com/dawidolko/ATM-System-Java-Swing/main/img/photo17.png)
+
+![Transaction history window with the account statement table and the EDIT, DELETE and CLEAR buttons](https://raw.githubusercontent.com/dawidolko/ATM-System-Java-Swing/main/img/photo22.png)
 
 ## Database
 
